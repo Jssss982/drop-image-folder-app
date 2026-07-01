@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell/editor temp files
+*.ps1xml
+*.ps1~
+*.tmp
+*.log
+
+# Generated icon folders and release archives
+*.ico
+*.zip
+
+# Editors
+.vscode/
+.idea/
